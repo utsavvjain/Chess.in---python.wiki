@@ -1,4 +1,3 @@
-# Chess.in -A multiplayer chess game
 ## Introduction
 Chess.in is a multiplayer chess game which allows user to play chess with their friends connected over a local area network. The user can also chat with his/her opponent making it as one of the key feature of this game.
 ## About
