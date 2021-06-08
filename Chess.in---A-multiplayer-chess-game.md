@@ -22,7 +22,6 @@ This game includes a chess engine that can generate all possible valid moves of 
 
 ## Installation
 `git clone https://github.com/utsavvjain/Chess.in---python.git`<br/>
-`cd Chess.in---python`
 
 ## Commands
 ###  Server
