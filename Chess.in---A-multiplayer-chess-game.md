@@ -38,7 +38,8 @@ To start the server, run `python server/server.py`<br/>
 ### Client
 To start the game, run `python client/chess.py`<br/>
 **Dependencies** 
-* The working folder should contain a file named server_conf.cfg having a JSON string which contains field port, a sample has been shown.  
-`{  
+* The working folder should contain a file named server_conf.cfg having a JSON string which contains fields host and port, a sample has been shown.  
+`{
+"host" : "localhost",    
 "port" : 5500  
 }`  
