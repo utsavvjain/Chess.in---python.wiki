@@ -46,7 +46,7 @@ The game GUI consists of a chessboard in the center and a panel on the left side
 * server> This folder contains the server-side script of the game.
 * client> This folder contains the file chess.py along with some other modules, chess.py is the entry point of the game.
 * common> This folder contains files that are needed by both client-side and server-side scripts.
-*image> This folder contains all the image assets required by the game.
+* image> This folder contains all the image assets required by the game.
 
 ## Installation Instructions
 `git clone https://github.com/utsavvjain/Chess.in---python.git`<br/>
