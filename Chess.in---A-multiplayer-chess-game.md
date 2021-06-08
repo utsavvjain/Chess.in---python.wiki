@@ -27,11 +27,11 @@ The game GUI consists of a chessboard in the center and a panel on the left side
 
 ![Authentication window](https://github.com/utsavvjain/Chess.in---python/blob/main/image/authentication_window.png)
 
-* The UI after the user login 
+* The UI after the player login. 
 
 ![Ui after login](https://github.com/utsavvjain/Chess.in---python/raw/main/image/ui_after_loggin.png)
 
-* Two users connected to the server 
+* Two players connected to the server. 
 
 ![two_users](https://github.com/utsavvjain/Chess.in---python/raw/main/image/sending_invite.png)
 
