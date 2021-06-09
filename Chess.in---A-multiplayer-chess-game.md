@@ -23,19 +23,21 @@ The game GUI consists of a chessboard in the center and a panel on the left side
 
 * For a video demo please refer to [Chess.in demo vedio](https://github.com/utsavvjain/Chess.in---python/raw/main/demo.mp4)
 ## Sample Screenshots
-* The authentication window
 
 ![Authentication window](https://github.com/utsavvjain/Chess.in---python/blob/main/image/authentication_window.png)
 
-* The UI after the player login. 
 
 ![Ui after login](https://github.com/utsavvjain/Chess.in---python/raw/main/image/ui_after_loggin.png)
 
-* Two players connected to the server. 
 
-![two_users](https://github.com/utsavvjain/Chess.in---python/raw/main/image/sending_invite.png)
+![active_users](https://github.com/utsavvjain/Chess.in---python/blob/main/image/active_users.jpg)
 
-* When two players are playing
+
+![invitations](https://github.com/utsavvjain/Chess.in---python/blob/main/image/invitations_.jpg)
+
+
+![chat_recv](https://github.com/utsavvjain/Chess.in---python/blob/main/image/chat_recv.jpg)
+
 
 ![Two players playing](https://github.com/utsavvjain/Chess.in---python/raw/main/image/main_ui.png)
 
