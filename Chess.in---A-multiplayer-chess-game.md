@@ -21,7 +21,7 @@ Once logged in following is the general flow of the game.
 * Player can see his opponent moves at any point of time in notification window along with a timestamp.
 
 ## GUI Description
-The game GUI consists of a chessboard in the center and a panel on the left side of the game window. The panel has buttons to show the main feed, active users, invitations, and chatbox. In the main feed, there is a notification window that shows all the notifications to the user. When a user receives an invitation or chat, a small red dot appears on the invitation or chat icon. A notification stating the same is also shown in the notification window. The user has the option to either accept or decline an invite from other users. The bottom of the panel shows who's turn it is to play. When a user receives a check or performs an illegal move a text in red color appears in the panel.
+The game GUI consists of a chessboard in the center and a panel on the left side of the game window. The panel has buttons to show the main feed, active users, invitations, and chatbox. In the main feed, there is a notification window that shows all the notifications to the user. When a user receives an invitation or chat, a small red dot appears on the invitation or chat icon. A notification stating the same is also shown in the notification window. The bottom of the panel shows who's turn it is to play. When a user receives a check or performs an illegal move a text in red color appears in the panel.
 
 * For a video demo please refer to [Chess.in demo vedio](https://github.com/utsavvjain/Chess.in---python/raw/main/demo.mp4)
 ## Sample Screenshots
