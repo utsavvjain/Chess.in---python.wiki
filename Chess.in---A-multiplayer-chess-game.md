@@ -3,7 +3,7 @@ Chess.in is a multiplayer desktop chess game that allows users to play chess wit
 Chess.in uses a move generator that is capable of generating all possible valid moves of every chess piece. With network programming as its backbone, it uses an in-house developed networking framework for communicating with the server. Tkinter module is used for completing GUI requirements along with some in-house developed GUI components.
 
 ## About application
-The server-side and client-side scripts are both developed in python, without using any third-party external libraries. Client pull style of network communication is implemented in this project, the client (chess application) makes a request at regular intervals for various resources which are responded to by the server. The game server is a multithreaded server which means when a client sends a request, a thread is generated through which the client can communicate with the server.
+The server-side and client-side scripts are both developed in python, without using any third-party external libraries. Client pull style of network communication is implemented in this project, the client (chess application) makes a request at regular intervals for various resources which are responded to by the server. The game server is a multithreaded server which means when a client sends a request, a thread is generated through which the client can communicate with the server, making server capable of handling copious amounts of request at a particular time.
 
 ## Playing instruction and game rules
 The user has to first log in with his username and password. If the user is not registered then the username and password should be added as key-value pair in a file named users.txt (a server-side dependency).
