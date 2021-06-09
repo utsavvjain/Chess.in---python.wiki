@@ -12,7 +12,7 @@ Once logged in following is the general flow of the game.
 * The player who sent the invitation is awarded white pieces and hence makes the first move.
 * The recipient is awarded black pieces.
 * Each player can play a valid move and then wait for the other player.
-* While in the game the player will not be visible to other players and he/she is forbidden to send or accept invitations.
+* While in the game the player will not be visible to other non-playing players and he/she is forbidden to send or accept invitations.
 * The option to chat is only available when two players are in-game with each other.
 * When the game is over the users are again allowed to send or accept invitations thus starting a new game. 
 * If either of the players leaves the game, the other player is automatically declared as the winner.
