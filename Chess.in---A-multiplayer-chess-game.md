@@ -1,4 +1,4 @@
-# What is Chess. in?
+# What is Chess.in?
 Chess.in is a multiplayer desktop chess game that allows users to play chess with their friends connected over a local area network. The thing that makes it different from other chess applications is it can be played by multiple users, two users per game.
 Chess.in uses a move generator that is capable of generating all possible valid moves of every chess piece. With network programming as its backbone, it uses an in-house developed networking framework for communicating with the server. Tkinter module is used for completing GUI requirements along with some in-house developed GUI components.
 
