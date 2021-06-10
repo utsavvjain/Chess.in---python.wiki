@@ -44,11 +44,11 @@ The game GUI consists of a chessboard in the center and a panel on the left side
 ![Two players playing](https://github.com/utsavvjain/Chess.in---python/raw/main/image/main_ui.png)
 
 ## Code structure and files description
-* network_server > This folder contains the server-side network framework.
-* network_client> This folder contains a client-side network framework.
-* network_client> This folder contains common files required by client and server frameworks.
+* network_server > This folder contains the server-side part of network framework.
+* network_client> This folder contains the client-side part of network framework.
+* network_client> This folder contains common files required by both client-side and server-side part of network framework.
 * server> This folder contains the server-side script of the game.
-* client> This folder contains the file chess.py along with some other modules, chess.py is the entry point of the game.
+* client> This folder contains the file chess.py along with some other files for GUI, chess.py is the entry point of the game.
 * common> This folder contains files that are needed by both client-side and server-side scripts.
 * image> This folder contains all the image assets required by the game.
 
