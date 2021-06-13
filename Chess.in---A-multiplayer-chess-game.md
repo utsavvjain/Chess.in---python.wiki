@@ -76,7 +76,7 @@ To start the game, run `python client/chess.py`<br/>
 ```{
 "host" : "localhost",    
 "port" : 5500  
-}```
+}`
   
 ## Bibliography
 1. www.icons8.com
